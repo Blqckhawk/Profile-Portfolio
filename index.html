@@ -5,9 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio website for a frontend web developer showcasing projects, skills, and contact information."
+      content="Portfolio of Nkoe Iniobong Francis — frontend developer building modern, fast, and accessible web experiences with React, HTML, CSS, and JavaScript."
     />
+    <meta name="author" content="Nkoe Iniobong Francis" />
+    <meta name="theme-color" content="#07111f" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Open Graph / Twitter -->
+    <meta property="og:title" content="NKOE INIOBONG FRANCIS | Frontend Developer" />
+    <meta property="og:description" content="Modern, fast, and user-friendly web experiences. React, HTML, CSS, JavaScript." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="image/profilepic.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>NKOE INIOBONG FRANCIS | Frontend Developer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,20 +28,21 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header class="site-header">
-      <nav class="nav container">
-        <a href="#home" class="brand">Nkoe<span> Iniobong Francis</span></a>
+      <nav class="nav container" aria-label="Primary navigation">
+        <a href="#home" class="brand" aria-label="Home — Nkoe Iniobong Francis">Nkoe<span> Iniobong Francis</span></a>
         <div class="nav-actions">
-          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
-            <span class="theme-toggle-icon">🌙</span>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light mode">
+            <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
           </button>
-          <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
+          <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
           </button>
         </div>
-        <div class="nav-links">
+        <div class="nav-links" id="primary-navigation">
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
@@ -39,11 +51,11 @@
       </nav>
     </header>
 
-    <main id="home">
-      <section class="hero container">
+    <main id="main-content">
+      <section id="home" class="hero container" aria-labelledby="hero-heading">
         <div class="hero-copy reveal">
           <p class="eyebrow">Frontend Web Developer</p>
-          <h1>I build modern, fast, and user-friendly web experiences.</h1>
+          <h1 id="hero-heading">I build modern, fast, and user-friendly web experiences.</h1>
           <p class="hero-text">
             I turn ideas into polished interfaces with React, HTML, CSS, and JavaScript.
             Focused on performance, accessibility, and smooth interactions.
@@ -52,7 +64,7 @@
             <a href="#projects" class="btn btn-primary">View Projects</a>
             <a href="#contact" class="btn btn-secondary">Let’s Talk</a>
           </div>
-          <ul class="hero-highlights">
+          <ul class="hero-highlights" aria-label="Key strengths">
             <li>Responsive Design</li>
             <li>Pixel-Perfect UI</li>
             <li>Accessible Interfaces</li>
@@ -60,10 +72,10 @@
         </div>
         <div class="hero-card reveal" aria-label="Developer profile preview">
           <div class="photo-frame">
-            <img src="image/profilepic.jpeg" alt="Profile picture" />
+            <img src="image/profilepic.jpeg" alt="Portrait of Nkoe Iniobong Francis" width="400" height="500" loading="eager" decoding="async" fetchpriority="high" />
           </div>
-          <div class="avatar">NF</div>
-          <h2>Available for freelance & full-time roles</h2>
+          <div class="avatar" aria-hidden="true">NF</div>
+          <h2>Available for freelance &amp; full-time roles</h2>
           <p>
             Creating clean components, thoughtful animations, and scalable frontend solutions.
           </p>
@@ -71,11 +83,11 @@
         </div>
       </section>
 
-      <section id="about" class="section section-alt">
+      <section id="about" class="section section-alt" aria-labelledby="about-heading">
         <div class="container about-grid">
           <div class="reveal">
             <p class="eyebrow">About Me</p>
-            <h2>Crafting interfaces that feel effortless.</h2>
+            <h2 id="about-heading">Crafting interfaces that feel effortless.</h2>
             <p>
               I’m a frontend developer with a passion for solving problems through design and code.
               My work blends visual storytelling, clean architecture, and thoughtful UX to create experiences that feel both beautiful and intuitive.
@@ -92,18 +104,18 @@
         </div>
       </section>
 
-      <section id="projects" class="section container">
+      <section id="projects" class="section container" aria-labelledby="projects-heading">
         <div class="section-heading reveal">
           <p class="eyebrow">Selected Projects</p>
-          <h2>Recent work that reflects my style and skillset.</h2>
+          <h2 id="projects-heading">Recent work that reflects my style and skillset.</h2>
         </div>
         <div class="project-grid">
           <article class="project-card reveal">
-            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Laptop showing a modern landing page design" />
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Laptop showing a modern landing page design" width="900" height="600" loading="lazy" decoding="async" />
             <div class="project-card-body">
               <h3>Studio Landing Page</h3>
               <p>Designed and built a high-converting landing page with animated sections and responsive layout.</p>
-              <div class="tags">
+              <div class="tags" aria-label="Technologies used">
                 <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
@@ -111,11 +123,11 @@
             </div>
           </article>
           <article class="project-card reveal">
-            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Developer reviewing dashboard screens on a tablet" />
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Developer reviewing dashboard screens on a tablet" width="900" height="600" loading="lazy" decoding="async" />
             <div class="project-card-body">
               <h3>Dashboard UI</h3>
               <p>Developed a sleek admin dashboard with reusable components and a strong focus on clarity.</p>
-              <div class="tags">
+              <div class="tags" aria-label="Technologies used">
                 <span>React</span>
                 <span>UI Design</span>
                 <span>Accessibility</span>
@@ -123,11 +135,11 @@
             </div>
           </article>
           <article class="project-card reveal">
-            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Modern e-commerce interface on a desktop display" />
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Modern e-commerce interface on a desktop display" width="900" height="600" loading="lazy" decoding="async" />
             <div class="project-card-body">
               <h3>E-commerce Experience</h3>
               <p>Created a shopping experience with intuitive navigation, dynamic filters, and polished interactions.</p>
-              <div class="tags">
+              <div class="tags" aria-label="Technologies used">
                 <span>Frontend</span>
                 <span>UX</span>
                 <span>Performance</span>
@@ -137,29 +149,29 @@
         </div>
       </section>
 
-      <section id="skills" class="section section-alt">
+      <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
         <div class="container">
           <div class="section-heading reveal">
             <p class="eyebrow">Core Skills</p>
-            <h2>Tools and technologies I use to build great products.</h2>
+            <h2 id="skills-heading">Tools and technologies I use to build great products.</h2>
           </div>
-          <div class="skills-grid reveal">
-            <div class="skill-pill">HTML5</div>
-            <div class="skill-pill">CSS3</div>
-            <div class="skill-pill">JavaScript</div>
-            <div class="skill-pill">React</div>
-            <div class="skill-pill">Responsive Design</div>
-            <div class="skill-pill">Accessibility</div>
-            <div class="skill-pill">Git & GitHub</div>
-            <div class="skill-pill">Vite</div>
+          <div class="skills-grid reveal" role="list" aria-label="Core skills">
+            <div class="skill-pill" role="listitem">HTML5</div>
+            <div class="skill-pill" role="listitem">CSS3</div>
+            <div class="skill-pill" role="listitem">JavaScript</div>
+            <div class="skill-pill" role="listitem">React</div>
+            <div class="skill-pill" role="listitem">Responsive Design</div>
+            <div class="skill-pill" role="listitem">Accessibility</div>
+            <div class="skill-pill" role="listitem">Git &amp; GitHub</div>
+            <div class="skill-pill" role="listitem">Vite</div>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section container contact-section">
+      <section id="contact" class="section container contact-section" aria-labelledby="contact-heading">
         <div class="section-heading reveal">
           <p class="eyebrow">Contact</p>
-          <h2>Let’s create something memorable together.</h2>
+          <h2 id="contact-heading">Let’s create something memorable together.</h2>
         </div>
         <div class="contact-card reveal">
           <p>
@@ -169,23 +181,23 @@
           <form id="contactForm" novalidate>
             <div class="form-grid">
               <div class="form-group">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" placeholder="Your name" />
-                <p class="error-message" data-error-for="name"></p>
+                <label for="name">Name <span aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required aria-describedby="name-error" aria-invalid="false" maxlength="80" />
+                <p class="error-message" id="name-error" data-error-for="name" role="alert" aria-live="polite"></p>
               </div>
               <div class="form-group">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="you@example.com" />
-                <p class="error-message" data-error-for="email"></p>
+                <label for="email">Email <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="email-error" aria-invalid="false" maxlength="254" inputmode="email" />
+                <p class="error-message" id="email-error" data-error-for="email" role="alert" aria-live="polite"></p>
               </div>
             </div>
             <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"></textarea>
-              <p class="error-message" data-error-for="message"></p>
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required aria-describedby="message-error" aria-invalid="false" maxlength="2000"></textarea>
+              <p class="error-message" id="message-error" data-error-for="message" role="alert" aria-live="polite"></p>
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
-            <p class="form-status" id="formStatus" aria-live="polite"></p>
+            <p class="form-status" id="formStatus" aria-live="polite" role="status"></p>
           </form>
         </div>
       </section>
@@ -202,6 +214,10 @@
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
+    <noscript>
+      <style>.reveal{opacity:1;transform:none}</style>
+      <p style="text-align:center;padding:1rem;background:#ff7a7a;color:#000">JavaScript is disabled — theme toggle and form validation will not work, but all content remains accessible.</p>
+    </noscript>
   </body>
 </html>
